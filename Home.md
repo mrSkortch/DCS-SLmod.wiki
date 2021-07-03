@@ -7,25 +7,25 @@ Welcome to the DCS-SLmod wiki! This page is to document commands and features of
 ## General Commands 
 
 ## Admin Commands
-### -admin id spec <id>
+### -admin id spec _id_
 Moves a player of the specified Id to spectator. Type "-admin id spec" to receive a list of clients and then "-admin id spec X" to move the player. 
-### -admin id kick <id>
+### -admin id kick _id_
 Kicks a player of the specified Id from the server. Type "-admin id kick" to receive a list of clients and then "-admin id kick X" to kick the player. 
-### -admin id ban <id>
+### -admin id ban _id_
 Moves a player of the specified Id to spectator. Type "-admin id ban" to receive a list of clients and then "-admin id ban X" to ban the player. 
-### -admin spec <player name>
+### -admin spec _player name_
 Moves a player to spectator based on their name. 
-### -admin kick <player name>
+### -admin kick _player name_
 Kicks a player from the server based on their name. 
-### -admin ban <player name>
+### -admin ban _player name_
 Bans a player from the server based on their name. 
-### -admin ucidban <ucid>
+### -admin ucidban _ucid_
 Bans a player from the server based on their UCID. 
-### -admin unban <player name>
+### -admin unban _player name_
 Unbans a player based on their name. 
-### -admin add <player name>
+### -admin add _player name_
 Adds a player to the role of admin. 
-### -admin remove <player name>
+### -admin remove _player name_
 Removes a player to the role of admin.
 ### -admin pause
 Pauses/Resumes the server based on the current state. Note that this is dependent on saved pause settings in slmod and in the game. 
@@ -35,19 +35,19 @@ Overrides the slmod pause settings of automatically pausing/resume the server ba
 Restarts the current mission. 
 ### -admin load
 Command to display a list of missions that can be loaded. You then type "-load X" to load a specific mission. 
-### -admin alert <message>
+### -admin alert _message_
 Displays a message to all players in chat and trigger message box. 
 ### -admin score
 Displays the current penalty status of all connected players. 
-### -admin score statID <id>
+### -admin score statID _id_
 Displays a detailed breakdown of a specific players penalties. Uses the "statId" associated with each player as found in the stats file. 
-### -admin forgive <id> <type> <index>
+### -admin forgive _id_ _type_ _index_
     Forgives a player of a specific penalty. 
     id : statId
     type : th, tk, ch, ck represent teamHit, teamKill, collisionHit, and collisionKill. 
     index : The index of the penalty as described in score statId or the penaltyStats.lua file. 
-### -admin cleanup <time>
-Iterates the stats and penalty stats file and removes entries that are from an older format. For penalty stats it can remove any penalties from the list older than <time> days. 
+### -admin cleanup _time_
+Iterates the stats and penalty stats file and removes entries that are from an older format. For penalty stats it can remove any penalties from the list older than _time_ days. 
 ### -admin toggle vote
 Toggles on/off whether or not mission voting is allowed. 
 ### -admin vote start
@@ -63,10 +63,10 @@ Lists available stats commands
 ### -stats show
 ### -stats me
 ### -full stats me
-### -stats id <number>
-### -stats name <player name>
-### -full stats id <number>
-### -full stats name <player name>
+### -stats id _number_
+### -stats name _player name_
+### -full stats id _number_
+### -full stats name _player name_
 ### -stats ac me
 ### -stats penalty
 ### -stats mode
